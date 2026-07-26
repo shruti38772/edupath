@@ -1,0 +1,26 @@
+{
+    "Data Science": {
+        "roadmap": ["B.Sc Mathematics / B.Tech CSE", "Learn Python & SQL", "Data Analysis Internship", "M.Sc/Cert in Data Science", "Data Scientist Job"],
+        "description": "Extracting insights from data using statistics and machine learning."
+    },
+    "Software Engineering": {
+        "roadmap": ["B.Tech / BCA / MCA", "Learn Fullstack Dev", "Build Portfolio Projects", "Software Developer Intern", "SDE Role"],
+        "description": "Designing and building applications and systems."
+    },
+    "Civil Services": {
+        "roadmap": ["Any Bachelor's Degree", "UPSC / MPSC Preparation", "NCERT & Current Affairs", "Mains Exam Prep", "IAS/IPS/IRS Officer"],
+        "description": "Public administration and government service at high levels."
+    },
+    "Digital Marketing": {
+        "roadmap": ["B.Com / BBA / Any Degree", "SEO & SMM Certification", "Manage Social Media Internships", "Google Ads Certification", "Digital Marketing Manager"],
+        "description": "Promoting brands and products using digital channels."
+    },
+    "Design & UX": {
+        "roadmap": ["B.Des / BFA", "Learn Figma & Adobe Tools", "Build Design Portfolio", "UI/UX Internship", "Product Designer"],
+        "description": "Creating user-centric designs for digital and physical products."
+    },
+    "Healthcare Professional": {
+        "roadmap": ["MBBS / BAMS / BHMS", "Housemanship / Internship", "Post Graduation (MD/MS)", "Super Specialization", "Medical Consultant"],
+        "description": "Diagnosis, treatment, and prevention of diseases."
+    }
+}
